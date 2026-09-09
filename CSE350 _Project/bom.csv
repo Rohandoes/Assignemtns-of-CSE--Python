@@ -1,0 +1,11 @@
+﻿Name,Quantity,Component
+"S1, S2, S3, S4, S5, S6, S7, S8, S9",9," Pushbutton"
+"C1",1,"0.1 uF, 50 V Polarized Capacitor"
+"C10",1,"10 uF, 250 V Polarized Capacitor"
+"U1",1," Timer"
+"R1, R2, R3, R4, R5, R6, R7, R8",8,"1 kΩ Resistor"
+"R9",1,"5 kΩ Resistor"
+"BAT1, BAT2",2," 9V Battery"
+"S10",1," Slideswitch"
+"D1",1,"Red LED"
+"PIEZO1",1," Piezo"
